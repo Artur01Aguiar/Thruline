@@ -1,0 +1,50 @@
+{
+  "$comment": "Hooks do cofre-do-claude. Rode `npm run build` (gera dist/hooks/*.js) e ponha a config no .env (Supabase + ANTHROPIC_API_KEY pra captura de qualidade). SessionStart injeta sessões abertas; UserPromptSubmit retoma automaticamente ao detectar 'continua/aquele projeto'; SessionEnd resume a sessão via Haiku (ou rascunho heurístico sem API key).",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR}/dist/hooks/on-prompt.js\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR}/dist/hooks/inject-sessions.js\"",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR}/dist/hooks/inject-sessions.js\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR}/dist/hooks/capture-session.js\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

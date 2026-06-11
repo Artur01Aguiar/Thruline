@@ -1,0 +1,29 @@
+{
+  "name": "cofre-do-claude",
+  "version": "0.0.1",
+  "description": "Servidor MCP de memoria/contexto compartilhado entre as superficies do Claude.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "prepare": "tsc",
+    "start": "node dist/index.js",
+    "seed": "tsx src/seed.ts",
+    "embed": "tsx src/embed-backfill.ts",
+    "verify:remote": "node scripts/verify-remote.mjs",
+    "guardian": "node scripts/audit-once.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "@xenova/transformers": "^2.17.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

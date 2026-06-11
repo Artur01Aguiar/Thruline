@@ -1,0 +1,9 @@
+{
+  "$comment": "Conecta este cofre ao seu Claude Code. A config (Supabase, projeto) vem do arquivo .env na raiz — copie .env.example pra .env e preencha. Rode `npm install` antes (builda via prepare). Veja INSTALL.md.",
+  "mcpServers": {
+    "cofre-do-claude": {
+      "command": "node",
+      "args": ["dist/index.js"]
+    }
+  }
+}
