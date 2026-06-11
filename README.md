@@ -14,7 +14,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](https://www.typescriptlang.org/)
 [![Built on MCP](https://img.shields.io/badge/Built%20on-MCP-6e56cf.svg)](https://modelcontextprotocol.io/)
-[![Star on GitHub](https://img.shields.io/github/stars/<your-username>/thruline?style=social)](https://github.com/<your-username>/thruline)
+[![Star on GitHub](https://img.shields.io/github/stars/Artur01Aguiar/Thruline?style=social)](https://github.com/Artur01Aguiar/Thruline)
 
 </div>
 
@@ -60,8 +60,8 @@ Two paths. Start local (no account, no keys, under a minute). Move to the cloud 
 The default storage is a local JSON file. No Supabase, no API key, no credentials.
 
 ```bash
-git clone https://github.com/<your-username>/thruline.git
-cd thruline
+git clone https://github.com/Artur01Aguiar/Thruline.git
+cd Thruline
 npm install   # the "prepare" script compiles to dist/ for you
 ```
 
@@ -216,7 +216,7 @@ If the copy-paste tax is real for you too, the fastest way to help is to use it 
 If it saves you a handoff, **star the repo**. That's the signal that keeps this moving.
 
 ```bash
-git clone https://github.com/<your-username>/thruline
+git clone https://github.com/Artur01Aguiar/Thruline
 ```
 
 ## License
